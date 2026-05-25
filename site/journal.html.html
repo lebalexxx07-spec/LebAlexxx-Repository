@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Журнал — Проектная практика</title>
+    <link rel="stylesheet" href="css/styles-new.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">ПроектнаяПрактика</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="about.html">О проекте</a></li>
+                <li><a href="team.html">Участники</a></li>
+                <li><a href="journal.html" class="active">Журнал</a></li>
+                <li><a href="resources.html">Ресурсы</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>Журнал прогресса</h1>
+                <p class="subtitle">Работы по дням с 4 по 25 мая 2026 года</p>
+            </div>
+        </section>
+
+        <section class="journal-posts">
+            <div class="container">
+                <!-- 4 мая -->
+                <article class="post">
+                    <div class="post-header">
+                        <h2>Начало работы</h2>
+                        <time datetime="2026-05-04">4 мая 2026</time>
+                    </div>
+                    <div class="post-content">
+                        <p>Ознакомился с заданием учебной практики. Изучил структуру репозитория-шаблона. Создал локальный Git-репозиторий, настроил связь с удалённым репозиторием. Определил тему вариативной части — «Менеджер памяти».</p>
+                    </div>
+                </article>
+
+                <!-- 5 мая -->
+                <article class="post">
+                    <div class="post-header">
+                        <h2>Проектирование сайта</h2>
+                        <time datetime="2026-05-05">5 мая 2026</time>
+                    </div>
+                    <div class="post-content">
+                        <p>Спроектировал структуру статического сайта (главная, о проекте, участники, журнал, ресурсы). Создал HTML-файлы всех страниц, подключил общий CSS. Написал базовые стили (светлая тема, простой макет).</p>
+                    </div>
+                </article>
+
+                <!-- 6 мая -->
+                <article class="post">
+                    <div class="post-header">
+                        <h2>Наполнение контентом</h2>
+                        <time datetime="2026-05-06">6 мая 2026</time>
+                    </div>
+                    <div class="post-content">
+                        <p>Заполнил страницу «О проекте» описанием менеджера памяти. На главной странице разместил аннотацию с целями и задачами. Создал страницу участников с карточкой Лебедева А.А.</p>
+                    </div>
+                </article>
+
+                <!-- 7 мая -->
+                <article class="post">
+                    <div class="post-header">
+                        <h2>Новый дизайн</h2>
+                        <time datetime="2026-05-07">7 мая 2026</time>
+                    </div>
+                    <div class="post-content">
+                        <p>Переработал дизайн: инвертировал цвета (тёмная тема), выровнял текст по центру. Добавил тени у заголовков, стилизовал навигационное меню с анимацией перелистывания. Проверил адаптивность.</p>
+                    </div>
+                </article>
+
+                <!-- 8 мая -->
+                <article class="post">
+                    <div class="post-header">
+                        <h2>Завершение вёрстки</h2>
+                        <time datetime="2026-05-08">8 мая 2026</time>
+                    </div>
+                    <div class="post-content">
+                        <p>Завершил вёрстку всех страниц, исправил мелкие недочёты. Убедился, что сайт корректно отображается в разных браузерах. Сделал коммит «Базовая часть сайта завершена».</p>
+                    </div>
+                </article>
+
+                <!-- 11 мая -->
+                <article class="post">
+                    <div class="post-header">
+                        <h2>Исследование аллокаторов</h2>
+                        <time datetime="2026-05-11">11 мая 2026</time>
+                    </div>
+                    <div class="post-content">
+                        <p>Изучил теорию: системные вызовы sbrk / mmap, стратегии поиска блоков. Выбрал архитектуру — односвязный список свободных блоков, First Fit. Создал mymalloc.h с прототипами функций и структурой block_t.</p>
+                    </div>
+                </article>
+
+                <!-- 12 мая -->
+                <article class="post">
+                    <div class="post-header">
+                        <h2>Реализация my_malloc</h2>
+                        <time datetime="2026-05-12">12 мая 2026</time>
+                    </div>
+                    <div class="post-content">
+                        <p>Реализовал my_malloc с поиском по First Fit и разрезанием блоков. Временно использовал sbrk (позже заменю для Windows). Написал простейший Makefile для сборки.</p>
+                    </div>
+                </article>
+
+                <!-- 13 мая -->
+                <article class="post">
+                    <div class="post-header">
+                        <h2>free, calloc, realloc</h2>
+                        <time datetime="2026-05-13">13 мая 2026</time>
+                    </div>
+                    <div class="post-content">
+                        <p>Реализовал my_free с добавлением в список свободных блоков. Написал процедуру coalesce для слияния соседей. Добавил my_calloc и my_realloc.</p>
+                    </div>
+                </article>
+
+                <!-- 14 мая -->
+                <article class="post">
+                    <div class="post-header">
+                        <h2>Тестирование</h2>
+                        <time datetime="2026-05-14">14 мая 2026</time>
+                    </div>
+                    <div class="post-content">
+                        <p>Создал test.c с шестью тестовыми сценариями. Настроил цель run в Makefile для автоматической сборки и запуска тестов.</p>
+                    </div>
+                </article>
+
+                <!-- 15 мая -->
+                <article class="post">
+                    <div class="post-header">
+                        <h2>Отладка и первый успех</h2>
+                        <time datetime="2026-05-15">15 мая 2026</time>
+                    </div>
+                    <div class="post-content">
+                        <p>Исправил ошибки компиляции (sbrk → malloc, size_t). Добился успешного прохождения всех тестов: «All tests successfully passed!». Сделал коммит «Рабочий менеджер памяти».</p>
+                    </div>
+                </article>
+
+                <!-- 18 мая -->
+                <article class="post">
+                    <div class="post-header">
+                        <h2>Документирование</h2>
+                        <time datetime="2026-05-18">18 мая 2026</time>
+                    </div>
+                    <div class="post-content">
+                        <p>Написал research.md (обзор аллокаторов, фрагментации, стратегий). Создал technical-guide.md с архитектурой, алгоритмами, сборкой и примерами использования.</p>
+                    </div>
+                </article>
+
+                <!-- 19 мая -->
+                <article class="post">
+                    <div class="post-header">
+                        <h2>Схемы и иллюстрации</h2>
+                        <time datetime="2026-05-19">19 мая 2026</time>
+                    </div>
+                    <div class="post-content">
+                        <p>Подготовил в draw.io схемы: структура блока памяти, список свободных блоков, выделение/освобождение. Экспортировал в PNG, сохранил в images/, вставил в руководство.</p>
+                    </div>
+                </article>
+
+                <!-- 20 мая -->
+                <article class="post">
+                    <div class="post-header">
+                        <h2>Ресурсы и модификация</h2>
+                        <time datetime="2026-05-20">20 мая 2026</time>
+                    </div>
+                    <div class="post-content">
+                        <p>Обновил страницу ресурсов на сайте. Спроектировал модификацию — добавление стратегии Best Fit. Начал реализацию: написал функцию поиска наилучшего подходящего блока.</p>
+                    </div>
+                </article>
+
+                <!-- 21 мая -->
+                <article class="post">
+                    <div class="post-header">
+                        <h2>Завершение Best Fit</h2>
+                        <time datetime="2026-05-21">21 мая 2026</time>
+                    </div>
+                    <div class="post-content">
+                        <p>Реализовал Best Fit, протестировал. Обновил документацию, описал модификацию. Сделал коммит «Добавлена стратегия Best Fit».</p>
+                    </div>
+                </article>
+
+                <!-- 22 мая -->
+                <article class="post">
+                    <div class="post-header">
+                        <h2>Видео и README</h2>
+                        <time datetime="2026-05-22">22 мая 2026</time>
+                    </div>
+                    <div class="post-content">
+                        <p>Записал видео-презентацию (показ структуры, тестов, алгоритмов). Залил на YouTube. Обновил README.md кратким описанием и инструкцией по запуску.</p>
+                    </div>
+                </article>
+
+                <!-- 25 мая -->
+                <article class="post">
+                    <div class="post-header">
+                        <h2>Финальный отчёт</h2>
+                        <time datetime="2026-05-25">25 мая 2026</time>
+                    </div>
+                    <div class="post-content">
+                        <p>Подготовил итоговый отчёт (DOCX, PDF) в папку reports/. Провёл финальную проверку репозитория: все файлы на месте, коммиты осмысленные, сайт работает. Заполнил журнал прогресса и зафиксировал завершение проекта.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Проектная практика. Все права защищены.</p>
+        </div>
+    </footer>
+</body>
+</html>
